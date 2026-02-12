@@ -49,10 +49,10 @@ body {
   padding-bottom: calc(var(--toolbar-height) + var(--safe-area-bottom) + 16px);
 }
 
-/* Square aspect ratio for posts */
+/* Portrait aspect ratio (4:5) for posts */
 .post-card {
   position: relative;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   background-color: #efefef;
   cursor: grab;
